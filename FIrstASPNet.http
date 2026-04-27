@@ -1,0 +1,122 @@
+﻿@FIrstASPNet_HostAddress = https://localhost:7217
+
+POST {{FIrstASPNet_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+  "name":"walk dog",
+  "isComplete":true
+}
+
+###
+
+GET {{FIrstASPNet_HostAddress}}/todoitems
+
+###
+
+
+GET {{FIrstASPNet_HostAddress}}/todoitems/1
+
+###
+
+POST {{FIrstASPNet_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+  //Todo
+}
+
+###
+
+POST {{FIrstASPNet_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+   "name": "walk dog",
+  "isComplete": true
+}
+
+###
+
+
+GET {{FIrstASPNet_HostAddress}}/todoitems/1
+
+###
+
+GET {{FIrstASPNet_HostAddress}}/todoitems/1
+
+###
+
+POST {{FIrstASPNet_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+    "name": "walk dog",
+  "isComplete": true
+}
+
+###
+
+GET {{FIrstASPNet_HostAddress}}/todoitems
+
+###
+
+
+GET {{FIrstASPNet_HostAddress}}/todoitems/1
+
+###
+
+
+PUT {{FIrstASPNet_HostAddress}}/todoitems/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "feed fish",
+  "isComplete": false
+}
+
+###
+
+GET {{FIrstASPNet_HostAddress}}/todoitems
+
+###
+
+
+DELETE {{FIrstASPNet_HostAddress}}/todoitems/1
+
+###
+
+GET {{FIrstASPNet_HostAddress}}/todoitems
+
+###
+
+POST {{FIrstASPNet_HostAddress}}/todoitems
+Content-Type: application/json
+
+{ 
+  "name": "test",
+  "isComplete": true,
+  "secret": "gizli məlumat"
+}
+
+###
+
+GET {{FIrstASPNet_HostAddress}}/todoitems
+
+###
+
+POST {{FIrstASPNet_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+   "name": "test",
+  "isComplete": true,
+  "secret": "gizli məlumat"
+}
+
+###
+
+GET {{FIrstASPNet_HostAddress}}/todoitems
+
+###
